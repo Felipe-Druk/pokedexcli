@@ -1,0 +1,11 @@
+#executables
+./pokedexcli
+
+#vscode
+.vscode/
+
+#logs
+repl.log
+
+#git
+./gitignore
